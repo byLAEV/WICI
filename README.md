@@ -31,6 +31,91 @@ WICI therefore introduces a hierarchy of coordination without making personal id
 
 ---
 
+### 1.1 The Three Applications of the WICI Ecosystem
+
+WICI is composed of three independent applications with distinct responsibilities, permissions, and interaction boundaries. Together, they form one decentralized electronic ecosystem. They must not be described as interchangeable modules or as three interfaces to a single application.
+
+The three applications are:
+
+#### Application 1 — WICI Personal Identity Client
+
+The WICI Personal Identity Client is the individual's entry point into the WICI ecosystem.
+
+Its responsibilities include:
+
+- Creating and operating an individual's logical personal node.
+- Managing personal cryptographic identity, keys, authorization, and continuity.
+- Registering and managing personal identification credentials and their references.
+- Collecting, organizing, and presenting the evidence required by WICI verification procedures.
+- Supporting the verification, corroboration, and recognition of personal identification nodes.
+- Recording verification outcomes, certifications, limitations, and node status.
+- Determining whether a personal node satisfies the requirements to become eligible for participation in WICI Network.
+- Showing the number and status of personal nodes that have successfully completed the required procedures and are eligible to access WICI Network.
+
+Installing the client does not establish that a real human being has been verified. Creating a cryptographic node does not, by itself, prove that a unique human person controls it. The client must preserve the distinction between an unverified node, a node with incomplete evidence, a node under review, a verified and recognized node, and a node that is not accepted.
+
+**Passing the applicable verification and recognition procedures in Application 1 is a prerequisite for a personal node to qualify for participation in Application 2.** Merely downloading, installing, or running the client does not grant network membership.
+
+#### Application 2 — WICI Network
+
+WICI Network is the planetary network and infrastructure application. It provides the operational environment and tools for the network of worldwide personal-identification-document nodes and their collective and planetary coordination structures.
+
+Its scope includes:
+
+- Communication between eligible personal nodes, collective nodes, and planetary infrastructure components.
+- The 199 collective-node structure and its coordination procedures.
+- Continental, intercontinental-section, and World Consensus processes.
+- The Mother Node's program-code integrity and version-management functions.
+- Node discovery, network status, authorization, and participation management.
+- Defined verification, corroboration, interoperability, and jurisdictional communication services.
+- Network tools and infrastructure services required by participating nodes.
+- Handling requests for the generation and delivery of cryptographic proof payloads or scannable proof codes, under the applicable authorization and privacy rules.
+
+**WICI Network participation is gated by Application 1.** A personal node must present a valid, verifiable recognition or eligibility result issued through the WICI Personal Identity Client procedures before it can be admitted to the corresponding network functions. Network admission must be auditable and must not be inferred merely from possession of an application binary or network address.
+
+WICI Network coordinates the infrastructure; it does not become the owner of personal identities, personal private keys, or the original evidence held by individuals.
+
+#### Application 3 — WICI ZKP Reader
+
+The WICI ZKP Reader is the proof-request and proof-verification application intended for entities or people who need to verify specific information about an individual.
+
+Its workflow is:
+
+1. The requesting party uses the ZKP Reader to configure the exact attributes or claims it needs to verify.
+2. The request is presented to the individual's WICI Personal Identity Client.
+3. The individual reviews and authorizes the requested disclosure or proof operation, subject to the client's consent and policy controls.
+4. The Personal Identity Client communicates with WICI Network to request the generation or delivery of the corresponding scannable proof code.
+5. WICI Network coordinates the applicable proof-generation and delivery process using the authorized information and cryptographic protocols.
+6. The resulting scannable code is presented to the ZKP Reader.
+7. The reader scans the code and verifies the proof, its integrity, its scope, and any applicable validity or revocation information.
+8. The reader returns only the verification result and the claims that the proof was designed to establish.
+
+The reader must not receive unrestricted access to the individual's personal node or original identification documents merely because it requests a proof. The proof must disclose only what is necessary to satisfy the authorized request. A successful cryptographic proof establishes only the claims and conditions encoded in that proof; it does not automatically confer legal recognition or establish facts beyond its defined scope.
+
+#### 1.2 Application Boundaries and Access Rules
+
+The three applications have separate responsibilities:
+
+| Application | Primary responsibility | Access condition |
+|---|---|---|
+| WICI Personal Identity Client | Personal identity, evidence, verification, and node recognition | Individual installation; verification status remains explicit |
+| WICI Network | Planetary node network and infrastructure | Requires the applicable successful verification and recognition procedures from Application 1 |
+| WICI ZKP Reader | Requesting and verifying selective cryptographic proofs | Used by authorized proof requesters; proof access is limited by the holder's authorization and protocol rules |
+
+The principal interaction is:
+
+**Personal Identity Client → WICI Network → Scannable ZKP → ZKP Reader.**
+
+The proof request travels from the requesting party through the reader's configured requirements to the holder's client. The holder's client mediates authorization and requests the necessary proof operation from WICI Network. The resulting code is then scanned and verified by the reader.
+
+This interaction must preserve three independent controls:
+
+- **Identity and admission control:** Application 1 establishes the applicable recognition and eligibility status for participation in Application 2.
+- **Network and infrastructure control:** Application 2 coordinates network services and proof delivery under its protocols.
+- **Disclosure and verification control:** Application 3 specifies the requested claims and verifies the resulting proof, while the holder's client controls authorization.
+
+The applications may exchange authenticated requests, responses, proof objects, status references, and protocol messages. Their separation must remain visible in the architecture, implementation, permissions, testing, and documentation.
+
 ## 2. Fundamental Identity Model
 
 WICI distinguishes between six concepts that must not be treated as interchangeable.
