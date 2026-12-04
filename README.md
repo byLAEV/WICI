@@ -2,7 +2,7 @@
 ## World Identity Consensus Infrastructure
 ### Planetary Decentralized Identity Infrastructure
 
-**Architecture Proposal — Version 1.2**  
+**Architecture Proposal — Version 1.3**  
 **Designed and proposed by LAEV**
 
 ---
@@ -1117,4 +1117,447 @@ This document describes the architectural proposal, design principles, individua
 
 The proposal is subject to technical specification, implementation, independent verification, and future versioning.
 
-**Architecture Proposal — Version 1.2**
+**Architecture Proposal — Version 1.3**
+
+
+---
+
+## 27. Traceability, Travel History, and the Planetary Identification Context
+
+WICI recognizes that planetary travel already produces traceability outside WICI. Passports, visas, border procedures, transportation records, and the actions of external institutions can create records of a person's movement or eligibility to enter a jurisdiction.
+
+WICI must understand this existing reality without reproducing it in a more invasive form.
+
+**WICI's traceability must not exceed the traceability already produced by the existing planetary travel and identification infrastructure. Its design should seek to be less invasive wherever technically and legally possible.**
+
+The existence of a personal node or participation in one of the 199 collective nodes must not automatically create a public travel log or a network-wide location history.
+
+WICI distinguishes between:
+
+- People who remain within their current jurisdiction and do not regularly travel internationally.
+- People who can and do travel between jurisdictions using passports, visas, permits, or other recognized credentials.
+- People who voluntarily publish travel evidence, such as travel creators and YouTubers.
+- People who choose not to disclose their collective-node membership or the jurisdictions they have visited.
+
+### 27.1 Selective Disclosure of Collective-Node Membership
+
+A personal node may be able to prove, when required, that its holder participates in the WICI planetary structure or satisfies a defined condition related to one of the 199 collective nodes.
+
+The holder should be able to choose among disclosures permitted by the relevant protocol, for example:
+
+- Prove participation in the 199-node structure without naming the specific collective node.
+- Prove a specific collective-node relationship when it is required and the holder authorizes disclosure.
+- Decline to publish or voluntarily disclose the node to which the personal node belongs.
+- Avoid revealing the list of collective nodes visited or contacted unless the holder chooses to share that evidence or an applicable external procedure requires a defined disclosure.
+
+A proof of participation must not automatically reveal a complete travel history.
+
+### 27.2 Private, Verifiable, and Public History
+
+WICI must separate different history layers:
+
+1. **Private personal history:** records retained under the holder's control.
+2. **Verifiable history:** selected records or proofs that can be validated by an authorized recipient.
+3. **Shared history:** records intentionally disclosed to selected people, nodes, or entities.
+4. **Public history:** records deliberately published by the holder.
+
+A travel event must not become public merely because it was verified, used in a procedure, or communicated between nodes.
+
+The personal node should support selective sharing, audience selection, revocation of future access where technically possible, and clear indications of what cannot be recalled after public publication.
+
+### 27.3 Travel Creator and Personal Web Pages
+
+A person who voluntarily wants to publish a travel history—for example, a YouTuber traveling between jurisdictions—may use a personal webpage associated with their personal node.
+
+A proposed internal namespace could include examples such as:
+
+- `youtuber.wici`
+- `personal-node.wici`
+- A page associated with a specific personal node or collective-node context.
+
+These are architectural examples, not a claim that the `.wici` domain or public WICI web hosting is currently operational.
+
+The holder may publish selected travel evidence, videos, dates, proof references, or descriptions. The page must be controlled by the holder's personal node and must not automatically publish all node-to-node communications, passport data, visa details, or location history.
+
+A webpage associated with a jurisdictional or collective-node context does not mean that the jurisdiction owns the personal node or the person's published content.
+
+### 27.4 External Recognition and Travel
+
+WICI does not replace passports, visas, immigration permits, or the legal decisions of external institutions.
+
+A person traveling with a passport remains subject to the applicable external jurisdictions and institutions. WICI may support verification, continuity, document preparation, and communication where the relevant institution accepts or integrates those functions.
+
+The 199 collective nodes must not be presented as granting border entry, immigration status, or legal permission by themselves.
+
+---
+
+## 28. Credential Loss, Theft, and Continuity of Personal Identity
+
+WICI must support the holder when official identification documents are lost, stolen, damaged, or temporarily unavailable.
+
+Examples include the loss or theft of:
+
+- Passport.
+- National identity card.
+- Visa or residence document.
+- Driver's license.
+- Bank cards or other associated documents.
+
+The personal node should preserve the holder's cryptographic continuity and the verifiable references to previously issued credentials, even when the physical documents are unavailable.
+
+The personal node may record:
+
+- The holder's signed preliminary declaration.
+- The approximate time and location of the incident.
+- The list of affected documents and items.
+- References to credentials previously verified by their issuing institutions.
+- Relevant evidence supplied by the holder.
+- The external authorities and institutions contacted.
+- The current state of each credential, when an issuer or authorized source confirms it.
+- The procedure followed to report the incident and replace the documents.
+
+A WICI declaration is a preliminary record made through WICI. It is **not automatically a police report, a formal complaint, an official passport cancellation, or an institutional determination**.
+
+WICI must clearly show the difference between:
+
+- DECLARED_BY_HOLDER.
+- RECEIVED_BY_WICI.
+- PREPARED_FOR_EXTERNAL_FILING.
+- SUBMITTED_TO_EXTERNAL_AUTHORITY.
+- OFFICIALLY_RECEIVED, only after evidence of receipt is obtained.
+- UNDER_EXTERNAL_REVIEW.
+- RESOLVED, only when the relevant external process provides a supported outcome.
+
+WICI must not change an event to OFFICIALLY_RECEIVED merely because a PDF was generated or a message was sent.
+
+---
+
+## 29. WICI Jurisdictional Procedure Report
+
+WICI proposes a personal-node tool:
+
+**Generate Jurisdictional Procedure Report**
+
+The tool allows a holder to request a report for a particular procedure in a specific jurisdiction, based on the event or request recorded through their personal node.
+
+Examples include:
+
+- Reporting theft, robbery, loss, or damage.
+- Requesting replacement of an identification credential.
+- Preparing an immigration or administrative application.
+- Requesting a permit or authorization.
+- Preparing a complaint or petition.
+- Booking an appointment with an institution, where a supported booking channel exists.
+- Preparing for a procedure within the holder's jurisdiction of birth, residence, or current presence.
+
+The report should reduce the need for the holder to begin researching unfamiliar procedures from zero, especially when the holder is under stress, is unfamiliar with the local language, or has lost the documents normally used to identify themselves.
+
+### 29.1 Report Inputs
+
+The report-generation protocol should identify, as applicable:
+
+- The personal node that initiated the request.
+- The event or application recorded by the holder.
+- The jurisdiction where the procedure must take place.
+- The relevant institution or authority.
+- The holder's preferred language.
+- The type of procedure requested.
+- The credential references available to the personal node.
+- Whether the report is for preparation, appointment scheduling, or an already initiated external process.
+
+Only information necessary for the requested report should be sent to the procedure agent or other nodes. Sensitive source documents should remain under the holder's control unless disclosure is required and authorized.
+
+### 29.2 Required Report Contents
+
+A WICI Procedure Report should contain:
+
+1. Report identifier and generation date/time.
+2. Jurisdiction and institution involved.
+3. Description of the procedure and its purpose.
+4. A preliminary event or application statement based on the holder's declaration.
+5. A checklist of information and documents to prepare.
+6. The recommended steps, in order.
+7. Official contacts, addresses, telephone numbers, opening hours, and appointment channels when verified.
+8. Direct links to official forms, instructions, and institutional sources.
+9. Language support or a translated draft, clearly identified as a translation.
+10. The expected public-facing procedure, based on current official instructions.
+11. Points the holder should confirm with the institution.
+12. A source register, last-verification time, and information-confidence status.
+13. A clear distinction between WICI-generated material and documents officially received or issued by an external authority.
+
+The report may be exported as a PDF for printing or presenting to an institution. The PDF must state that it was generated by WICI and must not imitate an official government form, receipt, or certification unless the relevant authority has formally authorized that use.
+
+### 29.3 Procedure Agent and Node Responsibilities
+
+A specialized WICI procedure agent may:
+
+- Retrieve applicable procedure information from authorized sources.
+- Identify the jurisdiction and institution relevant to the request.
+- Prepare a draft statement or application using the holder's supplied facts.
+- Organize supporting evidence and credential references.
+- Produce a step-by-step checklist.
+- Identify contacts and supported appointment channels.
+- Explain what the holder should expect during the official process.
+- Flag missing information and uncertainties.
+- Generate a report in the holder's preferred language.
+
+The agent prepares and explains the procedure. It does not become the institution, file an official complaint without a supported and authorized integration, or decide the legal merits of the case.
+
+The corresponding collective node may assist with jurisdictional information and communication within its defined role. The personal node remains the holder's point of control.
+
+### 29.4 Source Quality and Updates
+
+Procedure information must be prioritized in this order:
+
+1. Current official laws, regulations, institutional instructions, and official service pages.
+2. Official contact directories and official forms.
+3. Other reliable sources, clearly labeled as supplementary.
+
+Each important procedural claim should be linked to its source and, where possible, its publication or verification date.
+
+If sources conflict, the report must show the conflict rather than silently selecting an answer. If a contact, form, or requirement cannot be verified, it must be labeled **UNVERIFIED — CONFIRM WITH THE INSTITUTION**.
+
+The report should not guarantee that a public office will act in a particular way. It should explain the published procedure and the expected steps while preserving the institution's actual legal authority.
+
+---
+
+## 30. Expected Official Procedure and Procedural Deviation Record
+
+A WICI Procedure Report should explain what the holder can reasonably expect from the public-facing procedure in the relevant jurisdiction.
+
+This section should be based on official, current sources and distinguish:
+
+- Published institutional procedure.
+- Applicable legal requirements, when verified.
+- Recommended preparation by WICI.
+- Expected service steps.
+- Matters that remain subject to the official's or institution's assessment.
+
+The purpose is to help the holder recognize when the process appears inconsistent with the published procedure—for example, when an office states that a document is mandatory even though the official source says it is not required for that specific filing.
+
+WICI must not automatically declare that an official acted unlawfully or unconstitutionally based only on the holder's account or an AI-generated comparison.
+
+When a possible deviation is reported, WICI may create a **Procedural Deviation Record** containing:
+
+- The relevant report and procedure version.
+- The official source describing the expected process.
+- The holder's account of what occurred.
+- The date, time, office, and available reference number.
+- The exact statement or action reported, where the holder can provide it.
+- Supporting documents or witness evidence, if voluntarily supplied.
+- The difference between the published procedure and the reported event.
+- Suggested clarification, escalation, or service-complaint channels.
+
+The record must label the holder's account as a report, not an independently established fact. It should allow corrections, additional evidence, and the institution's response to be attached.
+
+WICI's role is to preserve evidence, explain the published procedure, and help the holder identify appropriate next steps—not to replace judicial review or automatically adjudicate public servants.
+
+---
+
+## 31. Example WICI Procedure Report: Korean Traveler Robbed in Costa Rica
+
+This example demonstrates the intended workflow under the hypothetical assumption that the 199 collective nodes, personal nodes, procedure agents, and communication protocols are fully operational.
+
+**This is a design scenario, not a claim that the WICI planetary network or the example node identifiers are currently deployed.** The institutional information below is based on official public sources referenced at the end of this section and must be rechecked by a live implementation before each report is issued.
+
+### 31.1 Scenario
+
+A Korean national is traveling in Costa Rica and is robbed in San Ramón, Alajuela. The wallet and travel pouch contain the person's Korean passport, national identification document, bank cards, and other personal documents.
+
+The person still has access to their personal WICI node through an authorized device or recovery method.
+
+The person opens their personal node and selects:
+
+**Generate Jurisdictional Procedure Report → Theft of identification documents → Costa Rica → San Ramón.**
+
+The holder submits a preliminary declaration describing the incident. WICI records the declaration as holder-supplied information and does not mark it as an official police complaint.
+
+### 31.2 Simulated Node Coordination
+
+For this example only, the following functional labels are used:
+
+- Personal node: `WICI-PN-CASE-001`.
+- Costa Rica collective node: `WICI-CR-COLLECTIVE-EXAMPLE`.
+- Korea collective node: `WICI-KR-COLLECTIVE-EXAMPLE`.
+- Jurisdictional procedure agent: `WICI-JURISDICTIONAL-PROCEDURE-AGENT`.
+
+These are illustrative identifiers, not real WICI node addresses, public keys, phone numbers, or currently available services.
+
+The personal node sends the minimum necessary request to the procedure agent. The Costa Rica collective node supplies or verifies jurisdiction-specific procedural references. The Korea collective node may assist with Korean-language support and consular references. The personal node receives the generated report and controls what is shared with the authorities.
+
+### 31.3 Immediate Safety and Preparation
+
+The report begins with the following guidance:
+
+1. If the person is in immediate danger or requires emergency assistance, contact Costa Rica's emergency service at **9-1-1**. Do not wait for WICI.
+2. Contact the bank or card issuer to block stolen bank cards.
+3. Record the approximate time, location, sequence of events, and description of the stolen items while the memory is fresh.
+4. Preserve any available evidence, such as transaction alerts, photographs, messages, or witness contact details.
+5. Use the WICI report as a preparation document and proceed to the relevant official authority.
+
+### 31.4 Costa Rica — Official Police Reporting
+
+The report explains that the OIJ's published FAQ states that a foreign person may report a crime regardless of immigration status, that an identification document or lawyer is not required to file, and that the procedure is free.
+
+The OIJ states that formal complaints are received in person at its offices. Its published information describes service at the San José complaint office and regional delegations 24 hours a day, every day of the year. The person may report at an OIJ office and the institution can route the case internally.
+
+For a robbery, the report directs the person to report the criminal incident, rather than treating it only as a simple lost-passport event.
+
+The report may include the following verified contact reference for the OIJ San Ramón office, subject to live confirmation before use:
+
+- Telephone: **+506 2456-9055 / +506 2456-9056**.
+- Location reference: San Ramón Judicial Courts building, San Ramón center, Alajuela.
+
+If the contact details cannot be confirmed by the live directory, the report must instead provide the official OIJ central telephone or official office directory and label the local contact as requiring confirmation.
+
+The report should explain that the holder can present the WICI-generated statement as an aid to remembering and organizing the facts. The public authority determines how the statement is received and formalized.
+
+The report must also warn that the OIJ online pre-report system described in its official instructions requires Costa Rican digital signature for the listed online categories. WICI must not assume that a foreign traveler can use that system without meeting its requirements.
+
+### 31.5 Korean Consular Support
+
+The report provides the official Korean Embassy in Costa Rica contact reference:
+
+- Embassy telephone: **+506 2588-0852** (the official directory also lists additional main-line extensions).
+- Korean Consular Safety Call Center, 24 hours: **+82-2-3210-0404**.
+- Embassy address: 400 meters north and 200 meters west of Restaurante Rostipollos, Urbanización Trejos Montealegre, San Rafael de Escazú, San José, Costa Rica.
+- Official website: https://www.mofa.go.kr/cr-es/index.do
+
+The report advises the traveler to contact the Embassy or consular safety center for current instructions regarding the stolen Korean passport, identity verification, replacement or emergency travel documentation, and any required appointment.
+
+WICI must not invent a replacement passport checklist, fee, processing time, or guarantee that a particular temporary document will be issued. The Embassy confirms the current requirements and decides the applicable consular procedure.
+
+### 31.6 Expected Public-Facing Procedure
+
+Based on the OIJ's published guidance, the report tells the traveler to expect the following general process:
+
+1. The traveler explains the incident and provides the information they remember.
+2. The receiving office records or formalizes the report under its procedure.
+3. The absence of the stolen passport or national ID should not, according to the OIJ's published FAQ, by itself prevent the person from filing a complaint.
+4. The traveler asks for any receipt, case number, or reference that the authority issues.
+5. The OIJ assigns the report for the relevant follow-up and provides information about the process under its procedures.
+6. The traveler may later provide additional information or evidence through the appropriate office.
+
+This is a guide to the published procedure, not a guarantee of every operational detail or a substitute for the authority's current instructions.
+
+### 31.7 WICI Report Output
+
+The generated PDF may contain:
+
+- WICI report identifier and status.
+- Holder's preliminary declaration.
+- List of stolen credentials and property.
+- Credential references previously verified by issuing institutions.
+- Incident timeline and evidence checklist.
+- OIJ reporting steps and official contacts.
+- Korean Embassy and consular safety contacts.
+- A Korean-language summary and Spanish presentation draft.
+- The expected official process.
+- A checklist for recording the official receipt or reference.
+- A source register and verification timestamp.
+- A clear notice: **WICI-prepared document — not an official police complaint or government-issued document.**
+
+After the traveler visits the OIJ, the personal node may attach the official receipt or case reference, if provided. WICI then updates the event from PREPARED_FOR_EXTERNAL_FILING to the appropriate state supported by that evidence.
+
+### 31.8 If the Reported Procedure Deviates
+
+If the traveler reports that an office refused to receive the complaint solely because the passport was stolen, the WICI report should:
+
+1. Display the OIJ official FAQ stating that an identification document is not required to file.
+2. Ask the holder to record the office, date, time, and the reason given, without prompting them to make unsupported accusations.
+3. Prepare a clarification request or a procedural deviation record.
+4. Provide official service-complaint or escalation channels if the holder wishes to use them.
+5. Preserve the authority's response if one is received.
+
+WICI should identify a discrepancy between the reported interaction and the published procedure. It must not automatically label the official's conduct unconstitutional or unlawful without competent review.
+
+### 31.9 Official Source References for This Example
+
+- OIJ FAQ, including who may report, identification requirements, and formal complaint process: https://sitiooij.poder-judicial.go.cr/index.php/menu-ayuda/faq
+- OIJ complaint procedure: https://sitiooij.poder-judicial.go.cr/index.php/menu-apertura/participacion/alfabetizacion-ciudadana/proceso-denuncia
+- OIJ online pre-report instructions: https://sitiooij.poder-judicial.go.cr/index.php/menu-apertura/participacion/alfabetizacion-ciudadana/como-realizar-un-pre-reporte-en-linea
+- OIJ passport loss or disappearance service (for loss without a crime; not a substitute for reporting a robbery): https://sitiooij.poder-judicial.go.cr/index.php/component/phocadownload/category/385-servicios-a-personas?download=7755%3Areporte-de-perdida-o-extravio-pasaporte
+- Korean Embassy in Costa Rica: https://www.mofa.go.kr/cr-es/index.do
+- Korean Embassy contact and 24-hour consular safety center: https://www.mofa.go.kr/cr-ko/brd/m_6614/index.do?textMode=N
+
+The report-generation system must verify contact information, source availability, and jurisdictional requirements at the time of each actual request. The example does not establish that any WICI node or external institution has already integrated with WICI.
+
+---
+
+## 32. Appointment Scheduling, Applications, and Requests Through WICI
+
+Where an institution provides a supported digital channel or authorized integration, WICI may help the holder:
+
+- Identify the correct application or permit.
+- Prepare forms and supporting documentation.
+- Translate or organize required information.
+- Request an appointment.
+- Submit an application when the institution's system and the holder's authorization permit it.
+- Preserve the confirmation, appointment date, reference number, and subsequent response.
+
+WICI must distinguish between:
+
+- A prepared application.
+- An appointment request drafted by WICI.
+- An appointment request actually submitted.
+- An appointment confirmed by the institution.
+- An application officially received.
+- A permit or credential officially issued.
+
+The system must not claim that an appointment or application has been completed unless it receives a verifiable confirmation from the institution or its authorized channel.
+
+---
+
+## 33. Privacy and Traceability Validation Requirements
+
+The following scenarios should be added to WICI's validation roadmap:
+
+1. Prove participation in the 199-node structure without disclosing the specific collective node, where the protocol supports such a proof.
+2. Demonstrate that a holder can choose not to publish their collective-node membership.
+3. Demonstrate that verified travel events remain private by default.
+4. Publish selected travel records through a holder-controlled personal webpage.
+5. Demonstrate that publication of one travel event does not reveal all other travel or node communications.
+6. Demonstrate that a personal node can record a stolen passport while preserving its own cryptographic continuity.
+7. Generate a jurisdictional procedure report from a holder-supplied preliminary declaration.
+8. Include official sources, contact verification, requirements, and a timestamp in the report.
+9. Generate a printable PDF that clearly distinguishes WICI material from official documents.
+10. Demonstrate language support without altering the holder's declared facts.
+11. Compare the published official procedure with a holder-reported interaction.
+12. Create a procedural deviation record without automatically adjudicating misconduct.
+13. Attach evidence of an official filing and update the event state only when the evidence supports it.
+14. Demonstrate appointment preparation and distinguish a request from a confirmed appointment.
+15. Verify that procedure reports and travel records do not create a more invasive traceability system than the existing planetary passport and visa infrastructure.
+
+---
+
+## 34. Updated Long-Term Direction
+
+WICI's long-term direction includes not only identity continuity and planetary interoperability, but also practical assistance during ordinary and exceptional interactions with jurisdictions.
+
+The personal node should enable an individual to maintain evidence, credentials, and identity continuity while choosing what to disclose. The 199 collective nodes should provide jurisdictional coordination and procedural knowledge without automatically exposing a person's membership or travel history.
+
+When a holder voluntarily travels and publishes their experience, WICI may support a personal webpage and verifiable evidence. When the holder experiences theft, loss, or an administrative problem, WICI may prepare a jurisdiction-specific procedure report, organize the facts, provide verified contacts, explain the published process, and help the person approach the relevant institution with less uncertainty.
+
+The holder remains in control of the personal node and the information shared. External institutions retain their legal responsibilities and decisions. WICI provides continuity, preparation, interoperability, and evidence-based procedural guidance.
+
+**WICI must recognize that planetary traceability already exists outside its infrastructure. Its purpose is not to increase that traceability, but to provide a more privacy-preserving, holder-controlled, and practical way to maintain continuity and interact with the world.**
+
+---
+
+## 35. Version 1.3 Change Summary
+
+Version 1.3 extends the Architecture Proposal with:
+
+- A privacy-limited traceability and travel-history model.
+- Selective disclosure of collective-node membership.
+- Separation of private, verifiable, shared, and public history.
+- Holder-controlled personal webpages, including proposed `.wici` examples.
+- Credential loss and theft continuity.
+- A WICI Jurisdictional Procedure Report tool.
+- Source quality, freshness, and report-state requirements.
+- Expected official procedure and procedural deviation records.
+- A Korean traveler robbed in Costa Rica example.
+- Procedure preparation, appointment, and application support.
+- New validation scenarios for privacy, traceability, and jurisdictional reports.
+
+**Architecture Proposal — Version 1.3**
